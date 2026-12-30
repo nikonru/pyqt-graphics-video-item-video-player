@@ -224,3 +224,7 @@ class VideoControlWidget(QWidget):
     def leaveEvent(self, e):
         self.containsCursor.emit(False)
         return super().leaveEvent(e)
+    
+    def clearMedia(self):
+        self.__mediaPlayer.stop()
+        self.__mediaPlayer.setMedia(QMediaContent())

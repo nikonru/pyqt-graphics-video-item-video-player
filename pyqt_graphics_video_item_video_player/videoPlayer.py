@@ -86,6 +86,10 @@ class VideoPlayer(QWidget):
 
     def is_video_ended(self):
         return self.__is_video_ended
+    
+    def clearMedia(self):
+        self.stop()
+        self.__videoControlWidget.clearMedia()
 
     def __timerInit(self):
         self.__timer = QTimer()
